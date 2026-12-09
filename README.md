@@ -1,6 +1,6 @@
 # Li-S Host / Catalyst Screening
 
-리튬황전지 폴리설파이드 셔틀 억제용 호스트·촉매 후보를 Materials Project 데이터로 1차 선별하는 코드입니다.
+리튬황전지 폴리설파이드 셔틀 억제용 호스트 소재 후보를 Materials Project 데이터로 1차 선별하는 코드입니다.
 (인공지능재료설계 개인 프로젝트)
 
 ## 방법
