@@ -1,0 +1,5 @@
+pymatgen 2026.10.24
+mp-api 0.47.2
+matgl 4.2.0
+pandas 2.2.3
+matplotlib 3.10.0
